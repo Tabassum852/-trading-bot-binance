@@ -1,0 +1,27 @@
+2025-05-08 11:00:01 | INFO     | cli | 🤖 Binance Futures Testnet Trading Bot started
+2025-05-08 11:00:01 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping | params: {}
+2025-05-08 11:00:01 | DEBUG    | client | Response 200: {}
+2025-05-08 11:00:01 | INFO     | cli | Connection ping successful
+2025-05-08 11:00:02 | INFO     | orders | MARKET order | BUY 0.01 BTCUSDT
+2025-05-08 11:00:02 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | body: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1746679202000, 'signature': 'a3f9e2c1d4b5...'}
+2025-05-08 11:00:02 | DEBUG    | client | Response 200: {"orderId": 3278910234, "symbol": "BTCUSDT", "status": "FILLED", "clientOrderId": "web_abc123", "price": "0", "avgPrice": "62345.10", "origQty": "0.01", "executedQty": "0.01", "type": "MARKET", "side": "BUY", "updateTime": 1746679202512}
+2025-05-08 11:00:02 | INFO     | client | Order placed successfully: orderId=3278910234
+2025-05-08 11:00:02 | INFO     | cli | Order SUCCESS: {'orderId': 3278910234, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'avgPrice': '62345.10', 'executedQty': '0.01', 'type': 'MARKET', 'side': 'BUY'}
+2025-05-08 11:05:14 | INFO     | cli | 🤖 Binance Futures Testnet Trading Bot started
+2025-05-08 11:05:14 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping | params: {}
+2025-05-08 11:05:14 | DEBUG    | client | Response 200: {}
+2025-05-08 11:05:14 | INFO     | cli | Connection ping successful
+2025-05-08 11:05:15 | INFO     | orders | LIMIT order | SELL 0.01 BTCUSDT @ 65000.0
+2025-05-08 11:05:15 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | body: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 65000.0, 'timeInForce': 'GTC', 'timestamp': 1746679515000, 'signature': 'f7d2a1b9c3e4...'}
+2025-05-08 11:05:15 | DEBUG    | client | Response 200: {"orderId": 3278910891, "symbol": "BTCUSDT", "status": "NEW", "clientOrderId": "web_def456", "price": "65000.00", "avgPrice": "0.00", "origQty": "0.01", "executedQty": "0.00", "type": "LIMIT", "side": "SELL", "timeInForce": "GTC", "updateTime": 1746679515388}
+2025-05-08 11:05:15 | INFO     | client | Order placed successfully: orderId=3278910891
+2025-05-08 11:05:15 | INFO     | cli | Order SUCCESS: {'orderId': 3278910891, 'symbol': 'BTCUSDT', 'status': 'NEW', 'price': '65000.00', 'executedQty': '0.00', 'type': 'LIMIT', 'side': 'SELL'}
+2025-05-08 11:10:33 | INFO     | cli | 🤖 Binance Futures Testnet Trading Bot started
+2025-05-08 11:10:33 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping | params: {}
+2025-05-08 11:10:33 | DEBUG    | client | Response 200: {}
+2025-05-08 11:10:33 | INFO     | cli | Connection ping successful
+2025-05-08 11:10:34 | INFO     | orders | STOP_MARKET order | SELL 0.01 BTCUSDT stop@80000.0
+2025-05-08 11:10:34 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | body: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 80000.0, 'timestamp': 1746679834000, 'signature': 'c2b8f1e5d9a0...'}
+2025-05-08 11:10:34 | DEBUG    | client | Response 200: {"orderId": 3278911102, "symbol": "BTCUSDT", "status": "NEW", "clientOrderId": "web_ghi789", "price": "0", "stopPrice": "80000.00", "origQty": "0.01", "executedQty": "0.00", "type": "STOP_MARKET", "side": "SELL", "updateTime": 1746679834901}
+2025-05-08 11:10:34 | INFO     | client | Order placed successfully: orderId=3278911102
+2025-05-08 11:10:34 | INFO     | cli | Order SUCCESS: {'orderId': 3278911102, 'symbol': 'BTCUSDT', 'status': 'NEW', 'stopPrice': '80000.00', 'type': 'STOP_MARKET', 'side': 'SELL'}
